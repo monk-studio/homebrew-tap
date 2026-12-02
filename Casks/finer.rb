@@ -9,7 +9,7 @@ cask "finer" do
 
   livecheck do
     url "https://monk-studio.com/finer/release-notes"
-    regex(/Finer[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
+    regex(%r{<h2[^>]*>v?(\d+(?:\.\d+)+)</h2>\s*<span[^>]*>\d{4}/}i)
   end
 
   depends_on macos: :tahoe
