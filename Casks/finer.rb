@@ -1,6 +1,6 @@
 cask "finer" do
-  version "1.58.0"
-  sha256 "a31d0adee40bb43547ebf079fc21ee8bc2b271ab2868ccb224bec95800b13b9e"
+  version "1.59.0"
+  sha256 "07754cd877bcc9d9d9e981a5b94f835cb8faef612b110a1e3a68e714a191eae6"
 
   url "https://cdn.monk-studio.com/finer/downloads/Finer-#{version}.dmg"
   name "Finer"
